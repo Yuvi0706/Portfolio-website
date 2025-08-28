@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0d1117;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+text-shadow: 0 0 2px white, 0 0 2px white;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem;
+}
+
+.center-box {
+  animation: fadeIn 1.5s ease;
+}
+
+h1 {
+  font-size: 3rem;
+  margin: 20px 0;
+  font-weight: bold;
+  color: #58a6ff;
+}
+
+h1 span {
+  color: #ffffff;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #c9d1d9;
+}
+
+
+/* Stylish Navbar Top-Right */
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  right: 0;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: flex-end;
+  z-index: 999;
+  background-color: #121010; /* black background */
+}
+
+.nav-links {
+  list-style: none; /* removes bullets */
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.nav-links a {
+  color: #00bfff; /* sky blue */
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+.navbar {
+  background: rgba(18, 16, 16, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+}
+
+.profile-pic {
+  width: 270px;
+  height: 270px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #58a6ff;
+  box-shadow: 0 0 10px #58a6ff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

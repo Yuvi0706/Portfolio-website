@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yuvraj Vivek Ligade</title>
+
+  <!-- Google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+
+  <!-- small page CSS (self-contained so it works without editing your existing style.css) -->
+  <style>
+    /* Particles layer - full screen */
+    #particles-js {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      z-index: 0;
+      background: #0b0f13; /* fallback background */
+    }
+
+    /* Page content above particles */
+    .page {
+      position: relative;
+      z-index: 5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      text-align: center;
+      color: #fff;
+    }
+
+    /* Top-right nav */
+    header {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      padding: 18px 40px;
+      z-index: 10;
+      pointer-events: none; /* allow clicks only on links */
+    }
+    .nav-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 28px;
+      pointer-events: auto;
+    }
+    .nav-links a {
+      color: #66d2ff;
+      text-decoration: none;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      text-shadow: 0 0 8px rgba(102,210,255,0.25);
+      transition: color .18s, transform .18s, text-shadow .18s;
+      padding: 6px 4px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+    .nav-links a:hover {
+      color: #fff;
+      transform: translateY(-2px);
+      text-shadow: 0 0 18px rgba(102,210,255,0.6);
+    }
+
+    /* Profile image */
+    .avatar {
+      width: 320px;              /* big — adjust if needed */
+      height: 320px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid rgba(102,210,255,0.95);
+      box-shadow: 0 0 50px rgba(102,210,255,0.16);
+      background: #fff;
+      display: block;
+      margin: 0 auto 28px;
+    }
+
+    /* Name + hello */
+    .hello {
+      font-family: 'Orbitron', 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: clamp(28px, 5.6vw, 64px); /* responsive */
+      line-height: 1.05;
+      margin: 0;
+    }
+    .hello .accent {
+      color: #66d2ff;
+      text-shadow: 0 4px 24px rgba(102,210,255,0.18);
+      margin-right: 6px;
+    }
+    .tagline {
+      margin-top: 12px;
+      color: #cfefff;
+      font-size: clamp(14px, 1.8vw, 20px);
+      font-weight: 500;
+      opacity: 0.95;
+    }
+
+    /* small screens tweaks */
+    @media (max-width: 640px) {
+      .avatar { width: 200px; height: 200px; }
+      header { padding: 12px 18px; }
+      .nav-links a { font-size: 14px; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PART: particles background -->
+  <div id="particles-js"></div>
+
+  <!-- PART: header / nav top-right -->
+  <header>
+    <ul class="nav-links" role="navigation" aria-label="Main Navigation">
+      <li><a href="about.html">About</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- Main centered content -->
+  <main class="page" role="main">
+    <!-- Use your actual image path. I expect: img/profile.jpg -->
+<img src="Profile.png" alt="Yuvraj Vivek Ligade" class="avatar" id="Profile">
+
+    <h1 class="hello">
+      <span class="accent">Hello,</span>
+      I'm <strong>Yuvraj Vivek Ligade</strong>
+    </h1>
+
+    <div class="tagline">E&TC Engineering Student | Python & Embedded Enthusiast</div>
+  </main>
+
+  <!-- Particles.js library (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+  <!-- Initialize particles with your exact config (unchanged) -->
+  <script>
+    /* --- YOUR PARTICLES.JSON (kept exactly as you provided) --- */
+    particlesJS("particles-js",
+    {
+  "particles": {
+    "number": {
+      "value": 80,
+      "density": {
+        "enable": true,
+        "value_area": 800
+      }
+    },
+    "color": {
+      "value": "#ffffff"
+    },
+    "shape": {
+      "type": "circle",
+      "stroke": {
+        "width": 0,
+        "color": "#000000"
+      },
+      "polygon": {
+        "nb_sides": 5
+      },
+      "image": {
+        "src": "img/github.svg",
+        "width": 100,
+        "height": 100
+      }
+    },
+    "opacity": {
+      "value": 0.5,
+      "random": false,
+      "anim": {
+        "enable": false,
+        "speed": 1,
+        "opacity_min": 0.1,
+        "sync": false
+      }
+    },
+    "size": {
+      "value": 3,
+      "random": true,
+      "anim": {
+        "enable": false,
+        "speed": 40,
+        "size_min": 0.1,
+        "sync": false
+      }
+    },
+    "line_linked": {
+      "enable": true,
+      "distance": 150,
+      "color": "#ffffff",
+      "opacity": 0.4,
+      "width": 1
+    },
+    "move": {
+      "enable": true,
+      "speed": 6,
+      "direction": "none",
+      "random": false,
+      "straight": false,
+      "out_mode": "out",
+      "bounce": false,
+      "attract": {
+        "enable": false,
+        "rotateX": 600,
+        "rotateY": 1200
+      }
+    }
+  },
+  "interactivity": {
+    "detect_on": "canvas",
+    "events": {
+      "onhover": {
+        "enable": true,
+        "mode": "repulse"
+      },
+      "onclick": {
+        "enable": true,
+        "mode": "push"
+      },
+      "resize": true
+    },
+    "modes": {
+      "grab": {
+        "distance": 400,
+        "line_linked": {
+          "opacity": 1
+        }
+      },
+      "bubble": {
+        "distance": 400,
+        "size": 40,
+        "duration": 2,
+        "opacity": 8,
+        "speed": 3
+      },
+      "repulse": {
+        "distance": 200,
+        "duration": 0.4
+      },
+      "push": {
+        "particles_nb": 4
+      },
+      "remove": {
+        "particles_nb": 2
+      }
+    }
+  },
+  "retina_detect": true
+}
+    );
+  </script>
+</body>
+</html>
