@@ -90,3 +90,10 @@ p {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
 }
+ html {
+  scroll-padding-top: 100px; /* Adjust value = height of your navbar */
+}
+section {
+  padding-top: 120px; /* pushes section content down */
+  margin-top: -60px;  /* counter so spacing between sections stays normal */
+}
